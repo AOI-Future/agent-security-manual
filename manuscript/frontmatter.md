@@ -51,6 +51,6 @@ The appendices carry the cross-reference tables (threat-to-control-to-requiremen
 
 ## A note on scope and honesty
 
-This is a *living* manual. Agent security is moving faster than any print cycle. Specifications change (the MCP authorization model and the EMA standard discussed in Chapter 5 are recent and still settling); attack techniques change monthly. Where the book states something that depends on a moving external standard, it says so and cites the source in Appendix B. Where the book is confident, it uses SHALL. Where it is not, it uses SHOULD and explains the trade-off. The book never dresses an opinion up as a settled fact to sound authoritative. If you catch it doing so, that is a bug; the errata process is in the Changelog.
+This is a *living* manual. Agent security is moving faster than any print cycle. Specifications change (the MCP specification discussed in Chapter 5 shipped its largest revision to date on 28 July 2026, its Enterprise-Managed Authorization extension reached stable status in June 2026, and both will keep moving); attack techniques change monthly. Where the book states something that depends on a moving external standard, it says so and cites the source in Appendix B. Where the book is confident, it uses SHALL. Where it is not, it uses SHOULD and explains the trade-off. The book never dresses an opinion up as a settled fact to sound authoritative. If you catch it doing so, that is a bug; the errata process is in the Changelog.
 
 {mainmatter}
