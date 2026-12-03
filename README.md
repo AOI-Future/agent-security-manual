@@ -2,7 +2,7 @@
 
 A living manual on threats, controls, and verifiable assurance for autonomous (tool-using) AI agents. Written for engineers, security architects, and the people who have to sign off on shipping an agent.
 
-This repository is the **source of the free book (Tier 1 / "1F")**, published on Leanpub with GitHub sync. The paid execution layer (the verification kit) lives in a separate repository.
+This repository is the **source of the book (Tier 1 / "1F")**, published on Leanpub with GitHub sync. The current revised edition (2026-12-03) is sold on Leanpub at a suggested price of $5 (minimum $0, pay what you want). The paid execution layer (the verification kit) lives in a separate repository.
 
 **Not sure where you stand?** Start with the free [AI Agent Security Self-Assessment Checklist](https://github.com/AOI-Future/ai-agent-security-checklist) — 20 yes/no questions, each mapped to a TH-\*/REQ-\* identifier and the chapter of this manual that explains it ([printable PDF, EN/JA](https://0xshugo.gumroad.com/l/agent-security-checklist)).
 
@@ -47,4 +47,4 @@ The companion **AI Agent Security Verification Kit** (executable tests, checklis
 
 ## Status
 
-First edition, living document. See `manuscript/changelog.md` for the current revision and errata process.
+Revised edition (2026-12-03), living document. On Leanpub: suggested price $5, minimum $0. See `manuscript/changelog.md` for the current revision and errata process.
