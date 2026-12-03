@@ -65,6 +65,25 @@ The inverse index lets you start from a requirement — for instance when triagi
 | REQ-077 | TH-08, TH-09 (independent effect monitoring) |
 | REQ-078 | TH-01, TH-06 (inter-agent communication boundary) |
 
+## External crosswalk: OWASP Top 10 for Agentic Applications (ASI -> TH)
+
+Many readers arrive with the OWASP Top 10 for Agentic Applications (2026 edition) already in hand, and many auditors and buyers ask questions in its terms. This table translates those terms into this book's chain, so an ASI identifier can be followed down to the controls and requirements that answer it. It is a reading of two taxonomies against each other, not a normative mapping: the correspondence is by risk, not by wording, and several cells are many-to-many.
+
+| OWASP entry | Primary threat (TH) | Also touches | Where this book answers it (CT; key REQ) |
+|-------------|---------------------|--------------|-------------------------------------------|
+| ASI01 Agent Goal Hijack | TH-01 | TH-03, TH-04 | CT-07, CT-08; REQ-020, REQ-021, REQ-075 |
+| ASI02 Tool Misuse and Exploitation | TH-02 | TH-08 | CT-04, CT-05, CT-06, CT-08; REQ-010, REQ-011, REQ-012, REQ-015 |
+| ASI03 Identity and Privilege Abuse | TH-05 | TH-02, TH-06 | CT-02, CT-03, CT-05; REQ-001, REQ-002, REQ-003, REQ-013, REQ-076 |
+| ASI04 Agentic Supply Chain Vulnerabilities | TH-07 | — | CT-04, CT-13, CT-14; REQ-014, REQ-050, REQ-061 |
+| ASI05 Unexpected Code Execution (RCE) | TH-02 | TH-07, TH-08 | CT-06; REQ-011, REQ-012 |
+| ASI06 Memory & Context Poisoning | TH-04 | TH-03 | CT-07, CT-13; REQ-020, REQ-022, REQ-052, REQ-075 |
+| ASI07 Insecure Inter-Agent Communication | TH-06 | TH-01 | CT-03, CT-16; REQ-051, REQ-078 |
+| ASI08 Cascading Failures | TH-06 | TH-02 | CT-15, CT-16; REQ-040..REQ-047, REQ-073 |
+| ASI09 Human-Agent Trust Exploitation | none dedicated | TH-01, TH-02 | CT-08; REQ-015, REQ-053, REQ-056 |
+| ASI10 Rogue Agents | TH-09 (partial) | TH-02, TH-10 | CT-15, CT-16; REQ-042, REQ-066, REQ-070, REQ-072, REQ-077 |
+
+Two gaps are visible from this table, one in each direction, and both are stated rather than smoothed over. ASI09 has no dedicated threat class here: the book treats the exploitation of human trust as a design property of approval gates (Chapter 5) rather than as a threat class of its own, and whether it deserves one is recorded as a known item in the Changelog. In the other direction, three of this book's threat classes have no direct ASI counterpart. TH-08 (data exfiltration) appears in the OWASP list as an outcome of several entries rather than as an entry; TH-09 (audit and evaluation evasion) is touched only partly by ASI10; and TH-10 (model and service abuse) concerns the abuse of a model or service by its own users, which sits largely outside an application risk list. Those three rows are where the assurance material of Part IV goes beyond what the list asks for.
+
 ## Control-to-chapter index (CT -> where it is treated)
 
 Finally, a pointer from each control area to the chapter that develops it, so a reader who enters through this appendix can find the prose.
@@ -88,4 +107,4 @@ Finally, a pointer from each control area to the chapter that develops it, so a 
 | CT-15 Runtime posture / capability degradation | Chapter 8 |
 | CT-16 Control-plane integrity / authority conservation | Chapter 12 (primary), Chapters 4, 5, 7, 10 (supporting) |
 
-Together the three tables make the book navigable as a reference rather than only readable as a narrative. Start anywhere — a threat, a requirement, a control, a failing test — and the chain leads you to every other part it touches.
+Together the four tables make the book navigable as a reference rather than only readable as a narrative. Start anywhere — a threat, a requirement, a control, a failing test — and the chain leads you to every other part it touches.
